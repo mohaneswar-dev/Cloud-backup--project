@@ -1,0 +1,19 @@
+====== System Monitor Report ======
+Date:Sun May 24 10:11:53 IST 2026
+
+--- CPU Usage ---
+
+              total        used        free      shared  buff/cache   available
+Mem:           1.8G        364M        285M         28M        1.1G        1.2G
+Swap:          3.7G        512K        3.7G
+
+Filesystem      Size  Used Avail Use% Mounted on
+udev            883M     0  883M   0% /dev
+tmpfs           182M  1.3M  181M   1% /run
+/dev/sda4       113G  5.5G  102G   6% /
+tmpfs           907M     0  907M   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           907M     0  907M   0% /sys/fs/cgroup
+/dev/sda2       453M  118M  308M  28% /boot
+/dev/sda1       286M  5.4M  281M   2% /boot/efi
+tmpfs           182M   12K  182M   1% /run/user/1000
